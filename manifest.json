@@ -1,0 +1,1 @@
+{"name": "빅테크 분석판", "short_name": "빅테크", "start_url": "./", "display": "standalone", "background_color": "#f9f9f7", "theme_color": "#2a78d6", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
